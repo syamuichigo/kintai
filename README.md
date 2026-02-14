@@ -62,7 +62,7 @@ MAIL_FROM_NAME="${APP_NAME}"
 - https://mailtrap.io/inboxes
 
 ## ER図
-- [画像](./src/storage/app/public/kintai_ER.png)
+- ![ER図](./docs/kintai_ER.png)
 
 ## URL
 - 開発環境：http://localhost/
