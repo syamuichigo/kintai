@@ -73,10 +73,11 @@ https://mailtrap.io/inboxes
 **管理者**
 - メールアドレス：admin@example.com
 - パスワード：password
+
 **一般ユーザー**
 - メールアドレス：usera@example.com
 - パスワード：password
-一般ユーザーは10個作成。
+
 user(a)@example.com
 カッコ内をa～jまで変更可。
 パスワードは統一
