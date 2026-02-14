@@ -1,0 +1,158 @@
+/* ログインコンテナ */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 60px);
+    padding: 40px 20px;
+}
+
+/* ログインフォーム */
+.login-form {
+    width: 100%;
+    max-width: 500px;
+    padding: 40px;
+}
+
+/* ログインタイトル */
+.login-title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+/* フォームグループ */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.form-group:last-of-type {
+    margin-bottom: 0;
+}
+
+/* フォームラベル */
+.form-label {
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* パスワードラッパー */
+.password-wrapper {
+    position: relative;
+}
+
+/* フォーム入力 */
+.form-input {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 14px;
+    color: #333;
+    background-color: #fff;
+    border: 1px solid #333;
+    border-radius: 4px;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.password-wrapper .form-input {
+    padding-right: 45px;
+}
+
+.form-input:focus {
+    border-color: #000;
+}
+
+.form-input.is-invalid {
+    border-color: #dc3545;
+}
+
+/* エラーメッセージ */
+.error-message {
+    display: block;
+    color: #dc3545;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* ログインボタン */
+.login-button {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #fff;
+    background-color: #000;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+    margin-top: 32px;
+}
+
+.login-button:hover {
+    opacity: 0.8;
+}
+
+.login-button:active {
+    opacity: 0.6;
+}
+
+/* 会員登録リンクコンテナ */
+.register-link-container {
+    text-align: center;
+    margin-top: 24px;
+}
+
+/* 会員登録リンク */
+.register-link {
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+    transition: opacity 0.2s;
+}
+
+.register-link:hover {
+    opacity: 0.7;
+    text-decoration: underline;
+}
+
+/* パスワード表示トグルボタン */
+.password-toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 12px;
+    padding: 4px 8px;
+    color: #666;
+    transition: color 0.2s;
+}
+
+.password-toggle:hover {
+    color: #333;
+}
+
+.password-toggle:focus {
+    outline: none;
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 768px) {
+    .login-container {
+        padding: 20px;
+    }
+
+    .login-form {
+        padding: 30px 20px;
+    }
+}
