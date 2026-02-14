@@ -15,7 +15,7 @@
     <header class="header">
         <div class="header-container">
             <div class="header-logo">
-                <img src="{{ asset('storage/image/CT.png') }}" alt="COACHTECH" class="logo-image">
+                <img src="{{ asset('storage/COACHTECHヘッダーロゴ.png') }}" alt="COACHTECH" class="logo-image">
             </div>
             @auth
             <nav class="header-nav">

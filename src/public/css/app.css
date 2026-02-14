@@ -37,6 +37,13 @@ body {
     font-weight: bold;
 }
 
+.logo-image {
+    height: 45px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
 .logo-text {
     font-size: 20px;
     font-weight: bold;
