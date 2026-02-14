@@ -58,12 +58,25 @@ MAIL_FROM_NAME="${APP_NAME}"
 ```
 
 **Mailtrap Web UI**
-- メールの確認は以下のURLからアクセスできます
-- https://mailtrap.io/inboxes
+メールの確認は以下のURLからアクセスできます
+https://mailtrap.io/inboxes
 
 ## ER図
 - ![ER図](./docs/kintai_ER.png)
 
 ## URL
+- 管理者：http://localhost/admin
 - 開発環境：http://localhost/
 - phpMyAdmin：http://localhost:8080/
+
+## ダミーユーザー
+**管理者**
+- メールアドレス：admin@example.com
+- パスワード：password
+**一般ユーザー**
+- メールアドレス：usera@example.com
+- パスワード：password
+一般ユーザーは10個作成。
+user(a)@example.com
+カッコ内をa～jまで変更可。
+パスワードは統一
